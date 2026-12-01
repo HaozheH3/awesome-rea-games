@@ -1519,6 +1519,20 @@ Roadster City is an original browser driving and stunt game shared through an X 
 
 ---
 
+### 🎪 RoadRival
+
+<img src="https://play-lh.googleusercontent.com/tZJ3NzT5TevJ02WYnXfsfxGm4b6CORGwDeRN_sNEpsrcmVbaEMNJQj6EnnYKqgHYsuUDLKL8j4bQfpkKc35fUf8=w1052-h592-rw" alt="RoadRival gameplay screenshot" width="400"><br><sub>[Public gameplay screenshot from Bink Online](https://play.google.com/store/apps/details?id=nl.binkonline.roadrival)</sub>
+
+RoadRival is a 3D browser strategy game by Bink Online. Players build the road attackers must follow, then defend their castle by placing towers around bends and picking upgrades between waves.
+
+<sub>▶ Playable browser showcase.</sub>
+
+| Project | Resources | What makes it different |
+|:--|:--|:--|
+| **RoadRival** | [Play](https://roadrival.io/) · [Creator page](https://xfps.itch.io/roadrival) | A player-built route, a 100-mission solo campaign and live online matches. |
+
+---
+
 <a id="contributing"></a>
 ## 🤝 Contributing
 
