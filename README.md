@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="#inventory"><img src="https://img.shields.io/badge/games-103-2f81f7.svg" alt="103 games"></a>
-  <a href="#inventory"><img src="https://img.shields.io/badge/projects-140-1f9d8a.svg" alt="140 projects"></a>
+  <a href="#inventory"><img src="https://img.shields.io/badge/projects-141-1f9d8a.svg" alt="141 projects"></a>
   <a href="#inventory"><img src="https://img.shields.io/badge/categories-8-ed9a45.svg" alt="8 categories"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributions-welcome-brightgreen.svg" alt="Contributions welcome"></a>
 </p>
@@ -1385,6 +1385,7 @@ The browser's offline dinosaur runner is a compact endless-jump game rather than
 | Project | Resources | What makes it different |
 |:--|:--|:--|
 | **zhxunzh84/rea-dino-reverse-engineering** | [zhxunzh84/rea-dino-reverse-engineering](https://github.com/zhxunzh84/rea-dino-reverse-engineering) | A REA-assisted study of Chrome Dinosaur Runner rules with an independent demonstration. |
+| **erkamyaman/rea-games** | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) · [Play](https://erkamyaman.github.io/rea-games/play/dino.html) | A clean-room Dino rebuild checked against recorded runs of the original (a BSD-3 copy of the game) with a fixed clock and seeded random numbers; its web, Godot and Rust (Bevy) ports match all 29 recorded cases and 63,000 inputs. It is one of ten games in rea-games, a record, spec and verify toolkit with an agent skill. |
 
 ---
 
