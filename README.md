@@ -2,8 +2,8 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <a href="#inventory"><img src="https://img.shields.io/badge/games-103-2f81f7.svg" alt="103 games"></a>
-  <a href="#inventory"><img src="https://img.shields.io/badge/projects-140-1f9d8a.svg" alt="140 projects"></a>
+  <a href="#inventory"><img src="https://img.shields.io/badge/games-104-2f81f7.svg" alt="104 games"></a>
+  <a href="#inventory"><img src="https://img.shields.io/badge/projects-141-1f9d8a.svg" alt="141 projects"></a>
   <a href="#inventory"><img src="https://img.shields.io/badge/categories-8-ed9a45.svg" alt="8 categories"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributions-welcome-brightgreen.svg" alt="Contributions welcome"></a>
 </p>
@@ -21,7 +21,7 @@ Each game has one representative image, a short introduction to the original rel
 |:--|--:|:--|
 | [🧭 Platformers & action adventures](#platformers--action-adventures) | 32 | Platforming, exploration, and story-led action. |
 | [🧙 RPGs & roguelikes](#rpgs--roguelikes) | 20 | Role-playing games, action RPGs, and roguelikes. |
-| [⚔️ Action, shooters & fighting](#action-shooters--fighting) | 14 | Open-world action, shooters, and fighting games. |
+| [⚔️ Action, shooters & fighting](#action-shooters--fighting) | 15 | Open-world action, shooters, and fighting games. |
 | [👻 Horror & suspense](#horror--suspense) | 5 | Survival horror and suspense. |
 | [🏁 Racing & sports](#racing--sports) | 13 | Racing, driving, skating, football, and other sports. |
 | [🏗️ Strategy & simulation](#strategy--simulation) | 7 | Management, simulation, and tactical strategy. |
@@ -774,6 +774,18 @@ This Xbox 360 RPG debuted in 2007 and tells the story of the immortal Kaim. The 
 ## ⚔️ Action, shooters & fighting
 
 Open-world action, shooters, and fighting games.
+
+### 🎯 Project I.G.I.: I'm Going In (2000)
+
+<a href="https://github.com/heaven-hm/project-igi-reversed/blob/main/docs/media/igi-running.jpg"><img src="https://raw.githubusercontent.com/heaven-hm/project-igi-reversed/main/docs/media/igi-running.jpg" alt="Project I.G.I. Reversed running" width="400"></a><br><sub>[Image source](https://github.com/heaven-hm/project-igi-reversed/blob/main/docs/media/igi-running.jpg)</sub>
+
+Project I.G.I.: I'm Going In is a 2000 Windows/PC tactical shooter. Project I.G.I. Reversed is an independent C11 reconstruction/hybrid runtime for it, separate from IGI-RE and HenryKun55/igi-recomp. A legally obtained US retail v1.0 `IGI.EXE` is required; no game assets or game binary are distributed. It contains 5,724 recovered C11 function files, 5,459 of them named (95.2%), totaling 305,402 lines across 102 modules, with 1,665 active direct-native C11 hooks and recompiled x86 fallback for the rest. It is playable on macOS at about 30 FPS and targets macOS, Linux and Windows. AI coding tools were used in development, debugging and testing. Release 0.0.1-alpha.
+
+| Project | Resources | What makes it different |
+|:--|:--|:--|
+| **heaven-hm/project-igi-reversed** | [heaven-hm/project-igi-reversed](https://github.com/heaven-hm/project-igi-reversed) | Independent C11 reconstruction/hybrid runtime with 1,665 active direct-native C11 hooks and recompiled x86 fallback; requires the user's US retail v1.0 `IGI.EXE`. |
+
+---
 
 ### 🚗 Grand Theft Auto: Vice City Stories
 
