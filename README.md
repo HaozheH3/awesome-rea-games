@@ -794,7 +794,7 @@ An action RPG (魔界战纪-魔女奇缘) by LEVEL-9, released in 2010. The hero
 
 | Project | Resources | What makes it different |
 |:--|:--|:--|
-| **java_port_games** | [Project](https://github.com/xianliflc/java_port_games) · [Play](https://xianliflc.github.io/java_port_games/mojie/play/index.en.html) · [Page and downloads](https://xianliflc.github.io/java_port_games/mojie/index.en.html) | A Godot port with bug fixes, HD graphics, English text and 4 optional content packs. More languages are planned. The port source is not published. |
+| **java_port_games** | [Project](https://github.com/xianliflc/java_port_games) · [Play](https://xianliflc.github.io/java_port_games/mojie/play/index.en.html) · [Page and downloads](https://xianliflc.github.io/java_port_games/mojie/index.en.html) | A Godot port with bug fixes, HD graphics, seven languages including English, and 4 optional content packs. More languages are planned. The port source is not published. |
 
 ---
 
