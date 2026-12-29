@@ -774,7 +774,7 @@ This Xbox 360 RPG debuted in 2007 and tells the story of the immortal Kaim. The 
 
 <a href="https://xianliflc.github.io/java_port_games/chutang/index.en.html"><img src="https://raw.githubusercontent.com/xianliflc/java_port_games/master/games/chutang/published/screenshots/en/2-map.png" alt="Chronicles of the Early Tang game image" width="400"></a><br><sub>[Screenshot from the port](https://xianliflc.github.io/java_port_games/chutang/index.en.html); the game art belongs to its rights holders.</sub>
 
-A Chinese turn-based RPG (初唐风云录) in which two people from the 21st century travel to Tang China. The release year is unknown.
+A turn-based RPG (初唐风云录) in which two people from the 21st century travel to the Tang dynasty. The release year is unknown.
 
 <sub>Original platform: Java ME (J2ME) phone, 240×320 screen.</sub>
 
@@ -788,7 +788,7 @@ A Chinese turn-based RPG (初唐风云录) in which two people from the 21st cen
 
 <a href="https://xianliflc.github.io/java_port_games/mojie/index.en.html"><img src="https://raw.githubusercontent.com/xianliflc/java_port_games/master/games/mojie/published/screenshots/en/02-map.png" alt="Netherworld Chronicle: The Witch's Tale game image" width="400"></a><br><sub>[Screenshot from the port](https://xianliflc.github.io/java_port_games/mojie/index.en.html); the game art belongs to its rights holders.</sub>
 
-A Chinese action RPG (魔界战纪-魔女奇缘) by LEVEL-9, released in 2010. The hero and the daughter of the Overlord look for the Overlord together.
+An action RPG (魔界战纪-魔女奇缘) by LEVEL-9, released in 2010. The hero and the daughter of the Overlord look for the Overlord together.
 
 <sub>Original platform: Java ME (J2ME) phone, 240×320 screen.</sub>
 
