@@ -2,8 +2,8 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <a href="#inventory"><img src="https://img.shields.io/badge/games-103-2f81f7.svg" alt="103 games"></a>
-  <a href="#inventory"><img src="https://img.shields.io/badge/projects-140-1f9d8a.svg" alt="140 projects"></a>
+  <a href="#inventory"><img src="https://img.shields.io/badge/games-105-2f81f7.svg" alt="105 games"></a>
+  <a href="#inventory"><img src="https://img.shields.io/badge/projects-142-1f9d8a.svg" alt="142 projects"></a>
   <a href="#inventory"><img src="https://img.shields.io/badge/categories-8-ed9a45.svg" alt="8 categories"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributions-welcome-brightgreen.svg" alt="Contributions welcome"></a>
 </p>
@@ -20,7 +20,7 @@ Each game has one representative image, a short introduction to the original rel
 | Browse | Games | What you will find |
 |:--|--:|:--|
 | [🧭 Platformers & action adventures](#platformers--action-adventures) | 32 | Platforming, exploration, and story-led action. |
-| [🧙 RPGs & roguelikes](#rpgs--roguelikes) | 20 | Role-playing games, action RPGs, and roguelikes. |
+| [🧙 RPGs & roguelikes](#rpgs--roguelikes) | 22 | Role-playing games, action RPGs, and roguelikes. |
 | [⚔️ Action, shooters & fighting](#action-shooters--fighting) | 14 | Open-world action, shooters, and fighting games. |
 | [👻 Horror & suspense](#horror--suspense) | 5 | Survival horror and suspense. |
 | [🏁 Racing & sports](#racing--sports) | 13 | Racing, driving, skating, football, and other sports. |
@@ -767,6 +767,34 @@ This Xbox 360 RPG debuted in 2007 and tells the story of the immortal Kaim. The 
 | Project | Resources | What makes it different |
 |:--|:--|:--|
 | **freefrank/LostOdysseyRecomp** | [freefrank/LostOdysseyRecomp](https://github.com/freefrank/LostOdysseyRecomp) | A Lost Odyssey recompilation project. |
+
+---
+
+### 🧙 Chronicles of the Early Tang
+
+<a href="https://xianliflc.github.io/java_port_games/chutang/index.en.html"><img src="https://raw.githubusercontent.com/xianliflc/java_port_games/master/games/chutang/published/screenshots/en/2-map.png" alt="Chronicles of the Early Tang game image" width="400"></a><br><sub>[Screenshot from the port](https://xianliflc.github.io/java_port_games/chutang/index.en.html); the game art belongs to its rights holders.</sub>
+
+A turn-based RPG (初唐风云录) in which two people from the 21st century travel to the Tang dynasty. The release year is unknown.
+
+<sub>Original platform: Java ME (J2ME) phone, 240×320 screen.</sub>
+
+| Project | Resources | What makes it different |
+|:--|:--|:--|
+| **java_port_games** | [Project](https://github.com/xianliflc/java_port_games) · [Play](https://xianliflc.github.io/java_port_games/chutang/play/index.en.html) · [Page and downloads](https://xianliflc.github.io/java_port_games/chutang/index.en.html) | A Godot port with bug fixes, HD graphics, seven languages including English, and 12 optional content packs. More languages are planned. The port source is not published. |
+
+---
+
+### 🧙 Netherworld Chronicle: The Witch's Tale
+
+<a href="https://xianliflc.github.io/java_port_games/mojie/index.en.html"><img src="https://raw.githubusercontent.com/xianliflc/java_port_games/master/games/mojie/published/screenshots/en/02-map.png" alt="Netherworld Chronicle: The Witch's Tale game image" width="400"></a><br><sub>[Screenshot from the port](https://xianliflc.github.io/java_port_games/mojie/index.en.html); the game art belongs to its rights holders.</sub>
+
+An action RPG (魔界战纪-魔女奇缘) by LEVEL-9, released in 2010. The hero and the daughter of the Overlord look for the Overlord together.
+
+<sub>Original platform: Java ME (J2ME) phone, 240×320 screen.</sub>
+
+| Project | Resources | What makes it different |
+|:--|:--|:--|
+| **java_port_games** | [Project](https://github.com/xianliflc/java_port_games) · [Play](https://xianliflc.github.io/java_port_games/mojie/play/index.en.html) · [Page and downloads](https://xianliflc.github.io/java_port_games/mojie/index.en.html) | A Godot port with bug fixes, HD graphics, seven languages including English, and 4 optional content packs. More languages are planned. The port source is not published. |
 
 ---
 
