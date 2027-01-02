@@ -2,8 +2,8 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <a href="#inventory"><img src="https://img.shields.io/badge/games-105-2f81f7.svg" alt="105 games"></a>
-  <a href="#inventory"><img src="https://img.shields.io/badge/projects-142-1f9d8a.svg" alt="142 projects"></a>
+  <a href="#inventory"><img src="https://img.shields.io/badge/games-106-2f81f7.svg" alt="106 games"></a>
+  <a href="#inventory"><img src="https://img.shields.io/badge/projects-143-1f9d8a.svg" alt="143 projects"></a>
   <a href="#inventory"><img src="https://img.shields.io/badge/categories-8-ed9a45.svg" alt="8 categories"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributions-welcome-brightgreen.svg" alt="Contributions welcome"></a>
 </p>
@@ -20,7 +20,7 @@ Each game has one representative image, a short introduction to the original rel
 | Browse | Games | What you will find |
 |:--|--:|:--|
 | [🧭 Platformers & action adventures](#platformers--action-adventures) | 32 | Platforming, exploration, and story-led action. |
-| [🧙 RPGs & roguelikes](#rpgs--roguelikes) | 22 | Role-playing games, action RPGs, and roguelikes. |
+| [🧙 RPGs & roguelikes](#rpgs--roguelikes) | 23 | Role-playing games, action RPGs, and roguelikes. |
 | [⚔️ Action, shooters & fighting](#action-shooters--fighting) | 14 | Open-world action, shooters, and fighting games. |
 | [👻 Horror & suspense](#horror--suspense) | 5 | Survival horror and suspense. |
 | [🏁 Racing & sports](#racing--sports) | 13 | Racing, driving, skating, football, and other sports. |
@@ -795,6 +795,20 @@ An action RPG (魔界战纪-魔女奇缘) by LEVEL-9, released in 2010. The hero
 | Project | Resources | What makes it different |
 |:--|:--|:--|
 | **java_port_games** | [Project](https://github.com/xianliflc/java_port_games) · [Play](https://xianliflc.github.io/java_port_games/mojie/play/index.en.html) · [Page and downloads](https://xianliflc.github.io/java_port_games/mojie/index.en.html) | A Godot port with bug fixes, HD graphics, seven languages including English, and 4 optional content packs. More languages are planned. The port source is not published. |
+
+---
+
+### 🧙 Hammer of the War God: Darkness Revived
+
+<a href="https://xianliflc.github.io/java_port_games/zhanshen/index.en.html"><img src="https://raw.githubusercontent.com/xianliflc/java_port_games/master/games/zhanshen/published/screenshots/en/2-map.png" alt="Hammer of the War God: Darkness Revived game image" width="400"></a><br><sub>[Screenshot from the port](https://xianliflc.github.io/java_port_games/zhanshen/index.en.html); the game art belongs to its rights holders.</sub>
+
+A top-down action RPG (战神之锤-黑暗复苏) by Dalian Sphinx Software, released in 2009. Humans on the ground fight the Yaxin people from underground.
+
+<sub>Original platform: Java ME (J2ME) phone, 240×320 screen.</sub>
+
+| Project | Resources | What makes it different |
+|:--|:--|:--|
+| **java_port_games** | [Project](https://github.com/xianliflc/java_port_games) · [Play](https://xianliflc.github.io/java_port_games/zhanshen/play/index.en.html) · [Page and downloads](https://xianliflc.github.io/java_port_games/zhanshen/index.en.html) | A Godot port with bug fixes, HD graphics, seven languages including English, difficulty levels and a challenge mode. More languages are planned. The port source is not published. |
 
 ---
 
